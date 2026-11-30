@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APEX MOTORS — Drive Your Dream</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <a href="#home" class="logo">APEX<span>MOTORS</span></a>
+    <nav class="nav" id="nav">
+      <a href="#home">Главная</a>
+      <a href="#popular">Популярные</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Сменить тему">☾</button>
+      <button class="icon-btn burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-bg" src="https://image.msar.me/unsplash/random?query=sports-car" alt="Спортивный автомобиль">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Premium Automotive</p>
+        <h1>DRIVE YOUR <em>DREAM</em></h1>
+        <p class="sub">Открой мир мощных и стильных автомобилей</p>
+        <a href="#catalog" class="btn">Смотреть автомобили</a>
+      </div>
+    </section>
+
+    <section class="section" id="popular">
+      <h2 class="title reveal">Популярные автомобили</h2>
+      <div class="grid" id="popularGrid"></div>
+    </section>
+
+    <section class="section alt" id="catalog">
+      <h2 class="title reveal">Каталог</h2>
+      <div class="toolbar reveal">
+        <input type="search" id="search" placeholder="Поиск по названию…">
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="grid" id="carGrid"></div>
+      <p class="empty" id="empty" hidden>Ничего не найдено</p>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-text reveal">
+        <h2 class="title left">О нас</h2>
+        <p>APEX MOTORS — салон автомобилей премиум-класса. Мы подбираем спорткары и флагманы ведущих марок и сопровождаем сделку от первого звонка до ключей в руках.</p>
+        <div class="stats">
+          <div><b>15+</b><span>лет опыта</span></div>
+          <div><b>2400</b><span>клиентов</span></div>
+          <div><b>30</b><span>марок</span></div>
+        </div>
+      </div>
+      <img class="about-img reveal" src="https://image.msar.me/unsplash/random?query=Mercedes" alt="Наш салон">
+    </section>
+
+    <section class="section alt" id="contacts">
+      <h2 class="title reveal">Контакты</h2>
+      <div class="contact-wrap reveal">
+        <div class="contact-info">
+          <p>📍 Бишкек, пр. Чуй 100</p>
+          <p>📞 +996 555 123 456</p>
+          <p>✉️ info@apexmotors.example</p>
+          <p>🕒 Ежедневно 9:00–20:00</p>
+        </div>
+        <form id="contactForm">
+          <input type="text" id="cName" placeholder="Ваше имя" required>
+          <input type="email" id="cEmail" placeholder="Email" required>
+          <textarea id="cMsg" rows="4" placeholder="Сообщение" required></textarea>
+          <button class="btn" type="submit">Отправить</button>
+          <p class="form-ok" id="formOk" hidden>Спасибо! Мы свяжемся с вами.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 APEX MOTORS. Все права защищены.</footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Закрыть">✕</button>
+      <img id="mImg" alt="">
+      <div class="modal-body">
+        <h3 id="mTitle"></h3>
+        <p id="mDesc"></p>
+        <ul class="specs" id="mSpecs"></ul>
+        <p class="price" id="mPrice"></p>
+        <a href="#contacts" class="btn" id="mBuy">Оставить заявку</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
